@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ayan - Data Science Portfolio | Machine Learning, Deep Learning, NLP & Analytics. Explore my projects, skills, and experience in data science and AI.">
+    <meta name="keywords" content="Data Science, Machine Learning, Portfolio, Ayan, Deep Learning, NLP, Python, AI">
+    <meta name="author" content="Ayan">
+    <meta name="theme-color" content="#0a0a1a">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" type="image/svg+xml">
+    
+    <title>Ayan | Data Scientist & AI Student</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">Loading Portfolio...</div>
+        </div>
+    </div>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particles-canvas"></canvas>
+    
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#hero" class="nav-logo">Ayan<span>.dev</span></a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="active">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#contact" class="nav-cta">Let's Talk</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero centered-hero" id="hero">
+        <div class="container hero-container-centered">
+            <div class="hero-badge centered-badge">
+                <span class="status-dot green-dot"></span>
+                Open to Data Science & AI Opportunities
+            </div>
+            
+            <div class="hero-profile-wrapper">
+                <div class="hero-profile-glow"></div>
+                <img src="assets/profile.png" alt="Ayan Kumar Batabyal" class="hero-profile-img">
+            </div>
+
+            <h1 class="hero-name-huge">
+                Ayan Kumar Batabyal
+            </h1>
+            
+            <div class="hero-title-role">
+                <span class="static-role">Data Science and AI Student</span>
+            </div>
+            
+            <p class="hero-description-centered">
+                Building intelligent systems at the intersection of deep learning, distributed 
+                computing, and agentic AI — transforming research into production-grade AI solutions.
+            </p>
+            
+            <div class="hero-actions-centered">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="#" id="resumeBtn" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+                    Resume
+                </a>
+                <a href="https://github.com/Ayan074" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/ayan45" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+        <!-- Scroll Down Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span class="tag-dot"></span>
+                    Get to Know Me
+                </div>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <p class="section-subtitle">A data-driven problem solver passionate about building intelligent systems</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-section reveal-left">
+                    <div class="about-card">
+                        <div class="about-terminal">
+                            <div class="terminal-header">
+                                <div class="terminal-dot red"></div>
+                                <div class="terminal-dot yellow"></div>
+                                <div class="terminal-dot green"></div>
+                                <span class="terminal-title">ayan@portfolio:~</span>
+                            </div>
+                            <div class="terminal-body">
+                                <div class="terminal-line">
+                                    <span class="terminal-prompt">$</span>
+                                    <span class="terminal-value">cat about_ayan.json</span>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-value">{</span>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-key">&nbsp;&nbsp;"name"</span><span class="terminal-value">:</span>
+                                    <span class="terminal-string">"Ayan Kumar Batabyal"</span><span class="terminal-value">,</span>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-key">&nbsp;&nbsp;"role"</span><span class="terminal-value">:</span>
+                                    <span class="terminal-string">"M.Sc. DS &amp; AI @ RKMVERI"</span><span class="terminal-value">,</span>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-key">&nbsp;&nbsp;"focus"</span><span class="terminal-value">:</span>
+                                    <span class="terminal-string">"Agentic AI, RL &amp; Distributed Systems"</span><span class="terminal-value">,</span>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-key">&nbsp;&nbsp;"stack"</span><span class="terminal-value">:</span>
+                                    <span class="terminal-string">["Python", "PyTorch", "FastAPI", "LLMs"]</span><span class="terminal-value">,</span>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-key">&nbsp;&nbsp;"foundation"</span><span class="terminal-value">:</span>
+                                    <span class="terminal-string">"B.Sc. Mathematics"</span><span class="terminal-value">,</span>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-key">&nbsp;&nbsp;"passion"</span><span class="terminal-value">:</span>
+                                    <span class="terminal-string">"Building autonomous AI systems"</span>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-value">}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <h3>AI Researcher in the Making 🚀</h3>
+                    <p class="about-text">
+                        I'm Ayan Kumar Batabyal — currently pursuing my M.Sc. in Data Science & Artificial Intelligence at
+                        <strong>Ramakrishna Mission Vivekananda Educational & Research Institute (RKMVERI)</strong>, Howrah.
+                        With a B.Sc. in Mathematics (2022–2025), I bring a rigorous analytical foundation that shapes how
+                        I approach every ML problem — not just building models, but truly understanding the mathematics that drive them.
+                    </p>
+                    <p class="about-text">
+                        My passion lies at the intersection of autonomous AI systems, distributed computing, and reinforcement
+                        learning. I've engineered multi-agent pipelines using A2A & MCP protocols, built fault-tolerant microservice
+                        platforms, and trained DQN agents for real-world optimization. I believe the future of AI is autonomous,
+                        collaborative, and mathematically grounded — and I'm building towards that vision every day.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🎓</span>
+                            <div>
+                                <div class="highlight-text">M.Sc. DS & AI</div>
+                                <div class="highlight-sub">RKMVERI (2025–2027)</div>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">📐</span>
+                            <div>
+                                <div class="highlight-text">B.Sc. Mathematics</div>
+                                <div class="highlight-sub">2022–2025</div>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🤖</span>
+                            <div>
+                                <div class="highlight-text">Agentic AI</div>
+                                <div class="highlight-sub">Multi-Agent Systems</div>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🌐</span>
+                            <div>
+                                <div class="highlight-text">Open Source</div>
+                                <div class="highlight-sub">GitHub: Ayan074</div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://github.com/Ayan074" class="btn-primary" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        View GitHub Profile
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span class="tag-dot"></span>
+                    Technical Arsenal
+                </div>
+                <h2 class="section-title">Skills & <span class="gradient-text">Expertise</span></h2>
+                <p class="section-subtitle">Technologies and tools I use to build autonomous systems and ML models</p>
+            </div>
+            
+            <div class="tech-stack-section reveal">
+                <div class="tech-grid categorized-grid">
+                    <!-- Category 1 -->
+                    <div class="tech-category-card">
+                        <div class="tech-cat-header">
+                            <span class="cat-icon">🤖</span>
+                            <h3>Gen AI & Agentic Systems</h3>
+                        </div>
+                        <div class="tech-chip-group">
+                            <div class="tech-chip">Retrieval-Augmented Generation (RAG)</div>
+                            <div class="tech-chip">Ollama / Local LLMs</div>
+                            <div class="tech-chip">LangChain / LlamaIndex</div>
+                            <div class="tech-chip">A2A & MCP Protocols</div>
+                            <div class="tech-chip">Multi-Agent Systems</div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="tech-category-card">
+                        <div class="tech-cat-header">
+                            <span class="cat-icon">🧠</span>
+                            <h3>Core Machine Learning</h3>
+                        </div>
+                        <div class="tech-chip-group">
+                            <div class="tech-chip">Python</div>
+                            <div class="tech-chip">PyTorch & TensorFlow</div>
+                            <div class="tech-chip">Scikit-Learn</div>
+                            <div class="tech-chip">XGBoost / LightGBM</div>
+                            <div class="tech-chip">OpenAI Gymnasium (RL)</div>
+                            <div class="tech-chip">OpenCV (Computer Vision)</div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="tech-category-card">
+                        <div class="tech-cat-header">
+                            <span class="cat-icon">⚡</span>
+                            <h3>Distributed Systems & Tools</h3>
+                        </div>
+                        <div class="tech-chip-group">
+                            <div class="tech-chip">FastAPI / Uvicorn</div>
+                            <div class="tech-chip">Redis / Celery</div>
+                            <div class="tech-chip">Git & GitHub</div>
+                            <div class="tech-chip">Selenium / Web Scraping</div>
+                            <div class="tech-chip">Pandas / NumPy</div>
+                            <div class="tech-chip">Mathematics & Statistics</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span class="tag-dot"></span>
+                    Featured Work
+                </div>
+                <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">End-to-end data science projects with real-world impact</p>
+            </div>
+
+            <!-- Project Filters -->
+            <div class="project-filters reveal">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="dl">Deep Learning / CV</button>
+                <button class="filter-btn" data-filter="agentic">Agentic AI & RL</button>
+                <button class="filter-btn" data-filter="distributed">Distributed Systems</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: AutoPrepAI -->
+                <div class="project-card reveal" data-category="agentic">
+                    <div class="project-image">
+                        <img src="assets/project-autoprepai.png" alt="AutoPrepAI Multi-Agent Pipeline">
+                        <div class="project-overlay">
+                            <div class="project-overlay-actions">
+                                <a href="https://github.com/Ayan074/AutoPrepAI" class="overlay-btn secondary" target="_blank" rel="noopener noreferrer">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Agentic AI & Multi-Agent Systems</div>
+                        <h3 class="project-title">AutoPrepAI Autonomous Data Science Pipeline</h3>
+                        <p class="project-desc">Engineered a distributed multi-agent system using Ollama (Llama 3.2), FastMCP, and an A2A protocol. Agents autonomously collaborate to perform data profiling, EDA, model training, and evaluation.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">Python</span>
+                            <span class="project-tech">Ollama / LLMs</span>
+                            <span class="project-tech">MCP (Model Context Protocol)</span>
+                            <span class="project-tech">A2A Protocol</span>
+                            <span class="project-tech">FastAPI</span>
+                            <span class="project-tech">Scikit-Learn</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: PriceScope -->
+                <div class="project-card reveal" data-category="distributed">
+                    <div class="project-image">
+                        <img src="assets/project-pricescope.png" alt="PriceScope Distributed Platform">
+                        <div class="project-overlay">
+                            <div class="project-overlay-actions">
+                                <a href="https://github.com/Ayan074/PriceScope" class="overlay-btn secondary" target="_blank" rel="noopener noreferrer">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Distributed Systems & Data Engineering</div>
+                        <h3 class="project-title">PriceScope Distributed Comparison Platform</h3>
+                        <p class="project-desc">Architected a fault-tolerant microservices platform scraping Amazon, eBay, and Walmart. Utilized FastAPI, Redis, and Celery for asynchronous task scheduling and real-time data aggregation.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">FastAPI</span>
+                            <span class="project-tech">Redis / Celery</span>
+                            <span class="project-tech">Selenium / BeautifulSoup</span>
+                            <span class="project-tech">Microservices</span>
+                            <span class="project-tech">AsyncIO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Gait Recognition -->
+                <div class="project-card reveal" data-category="dl">
+                    <div class="project-image">
+                        <img src="assets/project-gait.png" alt="Gait Recognition System">
+                        <div class="project-overlay">
+                            <div class="project-overlay-actions">
+                                <a href="https://github.com/Ayan074/Gait-Recognition" class="overlay-btn secondary" target="_blank" rel="noopener noreferrer">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Deep Learning & Computer Vision</div>
+                        <h3 class="project-title">Gait Recognition System</h3>
+                        <p class="project-desc">Developed a biometric identification system using Convolutional Neural Networks (CNNs) to analyze walking patterns from video feeds, implementing OpenCV for pose estimation and silhouette extraction.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">TensorFlow / Keras</span>
+                            <span class="project-tech">PyTorch</span>
+                            <span class="project-tech">CNN</span>
+                            <span class="project-tech">OpenCV</span>
+                            <span class="project-tech">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Smart HVAC -->
+                <div class="project-card reveal" data-category="agentic">
+                    <div class="project-image">
+                        <img src="assets/project-smarthvac.png" alt="Intelligent Energy Brain">
+                        <div class="project-overlay">
+                            <div class="project-overlay-actions">
+                                <a href="https://github.com/Ayan074/Smart-HVAC" class="overlay-btn secondary" target="_blank" rel="noopener noreferrer">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Reinforcement Learning</div>
+                        <h3 class="project-title">Intelligent Energy Brain for Smart Buildings</h3>
+                        <p class="project-desc">Trained Deep Q-Network (DQN) agents in custom OpenAI Gymnasium environments to optimize smart HVAC operations, significantly balancing energy consumption with thermal comfort.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">OpenAI Gymnasium</span>
+                            <span class="project-tech">Stable-Baselines3</span>
+                            <span class="project-tech">Q-Learning / DQN</span>
+                            <span class="project-tech">PyTorch</span>
+                            <span class="project-tech">TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Titanic ML -->
+                <div class="project-card reveal" data-category="ml">
+                    <div class="project-image">
+                        <img src="assets/project-titanic.png" alt="Titanic Survival Prediction">
+                        <div class="project-overlay">
+                            <div class="project-overlay-actions">
+                                <a href="https://github.com/Ayan074/Titanic-Survival" class="overlay-btn secondary" target="_blank" rel="noopener noreferrer">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Machine Learning</div>
+                        <h3 class="project-title">Titanic Passenger Survival Prediction</h3>
+                        <p class="project-desc">Executed end-to-end ML pipeline with extensive feature engineering (imputation, scaling, one-hot encoding). Compared Random Forest, XGBoost, LightGBM, and SVM for optimal accuracy and F1 scores.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">Scikit-Learn</span>
+                            <span class="project-tech">XGBoost / LightGBM</span>
+                            <span class="project-tech">Pandas / NumPy</span>
+                            <span class="project-tech">Seaborn</span>
+                            <span class="project-tech">Feature Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DATA VIZ STATS ===== -->
+    <section class="data-viz">
+        <div class="container">
+            <div class="viz-grid">
+                <div class="viz-card reveal">
+                    <div class="viz-number" data-target="1500">0</div>
+                    <div class="viz-label">Lines of ML Code</div>
+                    <div class="viz-bar"><div class="viz-bar-fill" data-width="90"></div></div>
+                </div>
+                <div class="viz-card reveal">
+                    <div class="viz-number" data-target="50">0</div>
+                    <div class="viz-label">Datasets Analyzed</div>
+                    <div class="viz-bar"><div class="viz-bar-fill" data-width="75"></div></div>
+                </div>
+                <div class="viz-card reveal">
+                    <div class="viz-number" data-target="25">0</div>
+                    <div class="viz-label">Models Trained</div>
+                    <div class="viz-bar"><div class="viz-bar-fill" data-width="85"></div></div>
+                </div>
+                <div class="viz-card reveal">
+                    <div class="viz-number" data-target="98">0</div>
+                    <div class="viz-label">Accuracy Achieved %</div>
+                    <div class="viz-bar"><div class="viz-bar-fill" data-width="98"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span class="tag-dot"></span>
+                    Journey So Far
+                </div>
+                <h2 class="section-title">Education & <span class="gradient-text">Experience</span></h2>
+                <p class="section-subtitle">My academic and professional journey in data science</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2025 — 2027</div>
+                        <h3 class="timeline-title">M.Sc. Data Science & Artificial Intelligence</h3>
+                        <div class="timeline-company">Ramakrishna Mission Vivekananda Educational & Research Institute (RKMVERI)</div>
+                        <p class="timeline-desc">
+                            Pursuing advanced specialization in ML, Deep Learning, Reinforcement Learning, and
+                            Distributed AI Systems. Building production-grade multi-agent pipelines and autonomous
+                            intelligent systems as part of coursework and research projects.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2025</div>
+                        <h3 class="timeline-title">Agentic AI & Distributed Systems Projects</h3>
+                        <div class="timeline-company">Self-Directed Research</div>
+                        <p class="timeline-desc">
+                            Engineered AutoPrepAI (multi-agent data science pipeline using A2A & MCP protocols),
+                            PriceScope (distributed microservices platform), and Smart HVAC (reinforcement
+                            learning for energy optimization). Published all projects on GitHub.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 — 2025</div>
+                        <h3 class="timeline-title">B.Sc. Mathematics</h3>
+                        <div class="timeline-company">University Education</div>
+                        <p class="timeline-desc">
+                            Completed undergraduate degree in Mathematics, building a rigorous foundation in
+                            linear algebra, probability theory, statistics, and calculus — the mathematical
+                            backbone that drives modern machine learning and AI systems.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 — 2024</div>
+                        <h3 class="timeline-title">Self-Learning & Open Source</h3>
+                        <div class="timeline-company">Online Platforms & GitHub</div>
+                        <p class="timeline-desc">
+                            Completed deep dives into Python, ML, Deep Learning, and Computer Vision through
+                            structured courses and hands-on projects. Built Gait Recognition System (CNN + OpenCV)
+                            and Titanic ML pipeline. Active on GitHub with open-source contributions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS SECTION ===== -->
+    <section class="certifications" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span class="tag-dot"></span>
+                    Credentials
+                </div>
+                <h2 class="section-title">Certifications & <span class="gradient-text">Achievements</span></h2>
+                <p class="section-subtitle">Recognized qualifications and accomplishments</p>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card reveal">
+                    <div class="cert-card-inner">
+                        <div class="cert-icon">🏆</div>
+                        <h3 class="cert-title">The Joy of Computing using Python</h3>
+                        <p class="cert-issuer">NPTEL</p>
+                        <p class="cert-date">Completed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span class="tag-dot"></span>
+                    Reach Out
+                </div>
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                <p class="section-subtitle">I'm always open to discussing data science opportunities and collaborations</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <h3>Get in Touch</h3>
+                    <p>
+                        Whether you have an exciting project, a job opportunity, or just want to
+                        chat about data science — I'd love to hear from you!
+                    </p>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">Email</span>
+                            <span class="contact-item-value">batabyalayan1@gmail.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">Location</span>
+                            <span class="contact-item-value">Howrah, West Bengal, India</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">💼</div>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">Status</span>
+                            <span class="contact-item-value">Open for Placements & Internships</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Ayan074" class="social-link" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ayan45" class="social-link" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                        <a href="mailto:batabyalayan1@gmail.com" class="social-link" aria-label="Email" title="Send Email">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Project Collaboration / Job Opportunity">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed & Built with <span class="heart">❤</span> by Ayan Kumar Batabyal — &copy; 2025
+                </p>
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <!-- ===== AI ASSISTANT ===== -->
+    <div class="ai-bot-container">
+        <button class="ai-bot-btn" id="aiBotBtn" aria-label="Open AI Assistant">
+            🤖
+            <div class="pulse"></div>
+        </button>
+        
+        <div class="ai-chat-window" id="aiChatWindow">
+            <div class="ai-chat-header">
+                <div class="ai-header-info">
+                    <div class="ai-avatar">🤖</div>
+                    <div>
+                        <div class="ai-title">Ayan's AI Assistant</div>
+                        <div class="ai-status">Online & Ready</div>
+                    </div>
+                </div>
+                <button class="ai-close-btn" id="aiCloseBtn" aria-label="Close chat">×</button>
+            </div>
+            
+            <div class="ai-chat-body" id="aiChatBody">
+                <div class="chat-message bot">
+                    Hi! 👋 I'm Ayan's custom AI assistant. I know all about his skills, projects, and background. 
+                    <br><br>
+                    What would you like to know?
+                </div>
+            </div>
+            
+            <div class="ai-chat-footer">
+                <div class="ai-quick-replies">
+                    <button class="quick-reply-btn">What are his skills?</button>
+                    <button class="quick-reply-btn">Tell me about AutoPrepAI</button>
+                    <button class="quick-reply-btn">How to contact him?</button>
+                </div>
+                <div class="ai-input-wrapper">
+                    <input type="text" class="ai-input" id="aiInput" placeholder="Ask me anything..." aria-label="Ask AI">
+                    <button class="ai-send-btn" id="aiSendBtn" aria-label="Send message">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
