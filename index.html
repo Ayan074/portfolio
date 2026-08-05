@@ -161,7 +161,7 @@
                     </div>
                     <div class="about-stat">
                         <div class="stat-number" data-count="2">0</div>
-                        <div class="stat-label">Degrees</div>
+                        <div class="stat-label">Research Internships</div>
                     </div>
                     <div class="about-stat">
                         <div class="stat-number" data-count="2">0</div>
@@ -475,6 +475,31 @@
             <div class="timeline">
                 <div class="timeline-item reveal">
                     <div class="timeline-dot active"></div>
+                    <div class="timeline-title">Research Intern — Flame University</div>
+                    <div class="timeline-meta">Employee Branding Research | Jul 2026 – Present</div>
+                    <p class="timeline-desc">
+                        Conducting research on <strong>Employee Branding</strong> using real-world organizational
+                        datasets. Applying statistical analysis, NLP techniques, and data-driven insights to
+                        understand employer brand perception and talent acquisition strategies.
+                    </p>
+                    <div class="timeline-badge">
+                        <span class="badge badge-green">Ongoing</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot active"></div>
+                    <div class="timeline-title">Summer Research Intern — IIEST Shibpur</div>
+                    <div class="timeline-meta">Dept. of Computer Science & Technology | May 2026 – Aug 2026</div>
+                    <p class="timeline-desc">
+                        Worked on building an <strong>Automated Handwritten Answer Grading System</strong>
+                        using deep learning and computer vision. Developed models for handwriting recognition,
+                        text extraction, and intelligent evaluation on handwritten answer sheet datasets.
+                    </p>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot inactive"></div>
                     <div class="timeline-title">M.Sc. Data Science & AI</div>
                     <div class="timeline-meta">RKMVERI, Belur | 2025 – 2027</div>
                     <p class="timeline-desc">
@@ -573,34 +598,24 @@
             <span>✉️ Send Me a Message</span>
             <button class="ai-chat-close" id="connectClose">&times;</button>
         </div>
-        <form class="connect-form" id="connectForm" action="https://formsubmit.co/batabyalayan1@gmail.com" method="POST">
-            <!-- FormSubmit config -->
-            <input type="hidden" name="_subject" value="Portfolio Contact from Website">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_next" value="https://ayan074.github.io/portfolio/">
-            <input type="hidden" name="_template" value="table">
-
+        <form class="connect-form" id="connectForm">
             <div class="form-group">
                 <label for="formName">Your Name</label>
-                <input type="text" id="formName" name="name" placeholder="John Doe" required autocomplete="name">
+                <input type="text" id="formName" placeholder="John Doe" required autocomplete="name">
             </div>
             <div class="form-group">
                 <label for="formEmail">Your Email</label>
-                <input type="email" id="formEmail" name="email" placeholder="john@example.com" required autocomplete="email">
+                <input type="email" id="formEmail" placeholder="john@example.com" required autocomplete="email">
             </div>
             <div class="form-group">
                 <label for="formMessage">Message</label>
-                <textarea id="formMessage" name="message" rows="4" placeholder="Hi Ayan, I'd like to connect..." required></textarea>
+                <textarea id="formMessage" rows="4" placeholder="Hi Ayan, I'd like to connect..." required></textarea>
             </div>
             <button type="submit" class="form-submit-btn">
-                <i class="fas fa-paper-plane"></i>&nbsp; Send Message
+                <i class="fas fa-paper-plane"></i>&nbsp; Open Email & Send
             </button>
+            <p class="form-hint">Opens your email app to send directly — no third party involved.</p>
         </form>
-        <div class="connect-success" id="connectSuccess" style="display:none;">
-            <div style="font-size:2.5rem; margin-bottom:0.75rem;">🎉</div>
-            <div style="font-weight:700; margin-bottom:0.5rem;">Message Sent!</div>
-            <div style="color:var(--text-secondary); font-size:0.85rem;">Thanks for reaching out. I'll get back to you soon!</div>
-        </div>
     </div>
 
     <!-- Script -->

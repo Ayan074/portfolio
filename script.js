@@ -369,12 +369,13 @@ function animateCounter(el) {
 }
 
 /* ============================
-   CONNECT FORM TOGGLE
+   CONNECT FORM TOGGLE & MAILTO
    ============================ */
 function initConnectForm() {
   const toggle = document.getElementById('connectToggle');
   const window_ = document.getElementById('connectWindow');
   const closeBtn = document.getElementById('connectClose');
+  const form = document.getElementById('connectForm');
 
   if (!toggle || !window_) return;
 
@@ -387,4 +388,23 @@ function initConnectForm() {
     window_.classList.remove('open');
     toggle.classList.remove('active');
   });
+
+  // Direct mailto: — no third party
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('formName').value.trim();
+      const email = document.getElementById('formEmail').value.trim();
+      const message = document.getElementById('formMessage').value.trim();
+
+      if (!name || !email || !message) return;
+
+      const subject = encodeURIComponent(`Portfolio Contact from ${name}`);
+      const body = encodeURIComponent(
+        `Hi Ayan,\n\n${message}\n\n— ${name}\n(${email})`
+      );
+
+      window.location.href = `mailto:batabyalayan1@gmail.com?subject=${subject}&body=${body}`;
+    });
+  }
 }
