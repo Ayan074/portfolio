@@ -3,10 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ayan Kumar Batabyal | Data Scientist & AI Researcher</title>
-    <meta name="description" content="Portfolio of Ayan Kumar Batabyal — Aspiring Data Scientist & AI Researcher specializing in Agentic AI, RAG Systems, Deep Learning, and Reinforcement Learning. M.Sc. DS & AI at RKMVERI.">
-    <meta name="keywords" content="Ayan Kumar Batabyal, Data Scientist, Machine Learning, Deep Learning, RAG, Agentic AI, Portfolio, RKMVERI">
+    <title>Ayan Kumar Batabyal | Data Science &amp; AI Portfolio</title>
+    <meta name="description" content="Portfolio of Ayan Kumar Batabyal — M.Sc. Data Science & AI at RKMVERI specializing in LLM Fine-Tuning (QLoRA/LoRA), Agentic AI (A2A & MCP), NLP, Distributed Systems, and Computer Vision.">
+    <meta name="keywords" content="Ayan Kumar Batabyal, Data Science, AI, Machine Learning, LLM Fine-Tuning, QLoRA, Agentic AI, A2A, MCP, FastAPI, Celery, Redis, RKMVERI, IIEST Shibpur, FLAME University">
     <meta name="author" content="Ayan Kumar Batabyal">
+
+    <!-- Open Graph / Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ayan074.github.io/portfolio/">
+    <meta property="og:title" content="Ayan Kumar Batabyal | Data Science & AI">
+    <meta property="og:description" content="M.Sc. Data Science & AI at RKMVERI. Building LLM fine-tuning pipelines, multi-agent systems, large-scale NLP research, and distributed data platforms.">
+    <meta property="og:image" content="https://ayan074.github.io/portfolio/assets/profile.png">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,7 +21,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
     <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- Styles -->
     <link rel="stylesheet" href="style.css">
@@ -28,7 +35,7 @@
     <canvas id="particles-canvas"></canvas>
 
     <!-- Background Blobs -->
-    <div class="bg-blobs">
+    <div class="bg-blobs" aria-hidden="true">
         <div class="blob blob-1"></div>
         <div class="blob blob-2"></div>
         <div class="blob blob-3"></div>
@@ -37,22 +44,28 @@
     <!-- ========== NAVBAR ========== -->
     <nav class="navbar" id="navbar">
         <div class="nav-inner">
-            <a href="#" class="nav-logo">AYAN<span>.AI</span></a>
+            <a href="#home" class="nav-logo">AYAN<span>.AI</span></a>
 
             <div class="nav-links">
                 <a href="#about">About</a>
+                <a href="#experience">Experience</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
-                <a href="#experience">Experience</a>
-                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <a href="#education">Education</a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle theme">
                     <i class="fas fa-sun"></i>
                 </button>
-                <a href="#contact" class="nav-cta">Connect With Me</a>
+                <a href="#contact" class="nav-cta">Connect</a>
             </div>
 
-            <button class="hamburger" id="hamburger" aria-label="Menu">
-                <span></span><span></span><span></span>
-            </button>
+            <div class="nav-mobile-actions">
+                <button class="theme-toggle mobile-theme-btn" id="theme-toggle-mobile" aria-label="Toggle light or dark theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
         </div>
     </nav>
 
@@ -60,19 +73,23 @@
     <div class="mobile-overlay" id="mobile-overlay"></div>
     <div class="mobile-nav" id="mobile-nav">
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a href="#contact">Connect</a>
+        <a href="Final_Resume.pdf" target="_blank" rel="noopener noreferrer" class="mobile-resume-link">
+            <i class="fas fa-file-pdf"></i> Resume
+        </a>
     </div>
 
     <!-- ========== HERO ========== -->
     <section id="home" class="hero">
         <div class="container hero-grid">
-            <div>
+            <div class="hero-copy">
                 <div class="hero-badge">
                     <span class="pulse-dot"></span>
-                    Open to AI/ML Opportunities
+                    Open to AI/ML &amp; Data Science Roles
                 </div>
 
                 <h1>Hello, I'm <br><span class="text-gradient">Ayan Kumar Batabyal</span>.</h1>
@@ -82,23 +99,34 @@
                 </div>
 
                 <p class="hero-description">
-                    M.Sc. Data Science & AI student at <strong>RKMVERI, Belur</strong> with a
-                    strong mathematical foundation. Proficient in <strong>PyTorch, RAG, and Agentic AI</strong>
-                    workflows using MCP & A2A architectures — actively seeking opportunities
-                    in AI/ML Engineering or Data Science.
+                    M.Sc. Data Science &amp; AI student at <strong>RKMVERI</strong> with a strong mathematical
+                    foundation. Hands-on with <strong>large-scale data processing, LLM fine-tuning (QLoRA/LoRA),
+                    multi-agent workflows (A2A &amp; MCP)</strong>, and distributed backends using
+                    <strong>Python, SQL, FastAPI, Celery &amp; Redis</strong>.
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn-primary">See My Work</a>
-                    <a href="Final_Resume.pdf" target="_blank" class="btn-outline">
-                        Resume <i class="fas fa-download"></i>
+                    <a href="#projects" class="btn-primary">
+                        Explore Work <i class="fas fa-arrow-right"></i>
                     </a>
+                    <a href="Final_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                        <i class="fas fa-file-pdf"></i> Resume
+                    </a>
+                    <button type="button" class="btn-ghost js-open-chat">
+                        <i class="fas fa-comment-dots"></i> Message Me
+                    </button>
                 </div>
 
                 <div class="hero-socials">
-                    <a href="https://github.com/Ayan074" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/ayan45" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:batabyalayan1@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://github.com/Ayan074" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ayan45/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:batabyalayan1@gmail.com" aria-label="Email" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
                 </div>
             </div>
 
@@ -108,14 +136,26 @@
                     <div class="hero-image">
                         <img src="assets/profile.png" alt="Ayan Kumar Batabyal" loading="eager">
                     </div>
-                    <div class="hero-floating-card">
+
+                    <div class="hero-floating-card hero-floating-top">
+                        <div class="floating-icon emerald-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <div>
+                            <div class="floating-label">Research</div>
+                            <div class="floating-value">IIEST Shibpur</div>
+                            <div class="floating-sub">&amp; FLAME University</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-floating-card hero-floating-bottom">
                         <div class="floating-icon">
                             <i class="fas fa-brain"></i>
                         </div>
                         <div>
                             <div class="floating-label">Core Focus</div>
-                            <div class="floating-value">GenAI & RAG</div>
-                            <div class="floating-sub">Agentic Systems</div>
+                            <div class="floating-value">LLMs &amp; Agentic AI</div>
+                            <div class="floating-sub">Distributed Systems</div>
                         </div>
                     </div>
                 </div>
@@ -134,89 +174,121 @@
             <div class="about-grid">
                 <div class="about-text reveal">
                     <p>
-                        I'm <strong>Ayan Kumar Batabyal</strong> — currently pursuing my <strong>M.Sc. in Data Science &
+                        I'm <strong>Ayan Kumar Batabyal</strong>, pursuing my <strong>M.Sc. in Data Science &amp;
                         Artificial Intelligence</strong> at <strong>Ramakrishna Mission Vivekananda Educational
-                        & Research Institute (RKMVERI)</strong>, Belur. With a B.Sc. in Mathematics from
-                        Midnapore College (CGPA: 7.76), I bring a rigorous analytical foundation
-                        that shapes how I approach every ML problem.
+                        &amp; Research Institute (RKMVERI)</strong>. Backed by a <strong>B.Sc. (Honours) in
+                        Mathematics</strong> from Midnapore College (Autonomous), I approach machine learning and
+                        data engineering from first principles.
                     </p>
                     <p>
-                        My expertise spans <strong>Machine Learning, Deep Learning, Computer Vision,
-                        Reinforcement Learning, and Large Language Models</strong>. I've engineered
-                        multi-agent pipelines using A2A & MCP protocols, built DQN-based
-                        energy optimization systems, and developed biometric identification
-                        using CNN architectures.
+                        My work spans <strong>large-scale data processing, statistical &amp; econometric modeling,
+                        NLP, computer vision, LLM fine-tuning (QLoRA/LoRA)</strong>, and <strong>distributed data
+                        pipelines</strong>. I've scraped and analyzed over <strong>1M+ Glassdoor reviews</strong>,
+                        fine-tuned <strong>Qwen2.5-3B-Instruct</strong> for rubric-based grading at IIEST Shibpur,
+                        and engineered fault-tolerant microservices with <strong>FastAPI, Celery, and Redis</strong>.
                     </p>
                     <p>
-                        I'm driven by the vision of turning <strong>strong theoretical foundations
-                        into production-ready AI solutions</strong> — and I'm actively seeking
-                        opportunities in AI/ML Engineering or Data Science roles.
+                        I'm passionate about turning <strong>rigorous theory into reliable, scalable AI and data
+                        systems</strong> — and actively exploring opportunities in AI/ML Engineering, Data Science,
+                        and Applied Research.
                     </p>
                 </div>
 
                 <div class="about-highlights reveal delay-2">
                     <div class="about-stat">
-                        <div class="stat-number" data-count="5">0</div>
-                        <div class="stat-label">Projects Built</div>
+                        <div class="stat-number" data-count="1" data-suffix="M+">0</div>
+                        <div class="stat-label">Reviews Analyzed</div>
                     </div>
                     <div class="about-stat">
-                        <div class="stat-number" data-count="2">0</div>
-                        <div class="stat-label">Research Internships</div>
+                        <div class="stat-number" data-count="0.857" data-decimals="3">0</div>
+                        <div class="stat-label">Grading Pearson r</div>
                     </div>
                     <div class="about-stat">
-                        <div class="stat-number" data-count="2">0</div>
-                        <div class="stat-label">Entrance Exams Cleared</div>
+                        <div class="stat-number" data-count="92" data-suffix="%">0</div>
+                        <div class="stat-label">Gait Rank-1 Acc.</div>
                     </div>
                     <div class="about-stat">
-                        <div class="stat-number" data-count="20" data-suffix="+">0</div>
-                        <div class="stat-label">Technologies</div>
+                        <div class="stat-number" data-count="9">0</div>
+                        <div class="stat-label">Autonomous AI Agents</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ========== EDUCATION ========== -->
-    <section id="education" class="education-section">
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="experience-section">
         <div class="container">
             <div class="section-header reveal">
-                <h2><span class="section-number">02.</span> Education</h2>
+                <h2><span class="section-number">02.</span> Experience</h2>
                 <div class="section-line"></div>
             </div>
 
-            <div class="education-grid">
-                <div class="edu-card reveal">
-                    <div class="edu-year">2025 – 2027</div>
-                    <div class="edu-degree">M.Sc. DS & AI</div>
-                    <div class="edu-school">RKMVERI, Belur</div>
-                    <div class="edu-details">
-                        Specialization in Deep Learning, NLP & Agentic AI.
+            <div class="experience-showcase reveal">
+                <div class="exp-visual">
+                    <img src="assets/project-grading.jpg" alt="Automated Long-Answer Grading via Fine-Tuned LLM" loading="lazy">
+                    <div class="project-image-overlay"></div>
+                    <div class="exp-visual-tag">
+                        <i class="fas fa-microchip"></i> QLoRA · Qwen2.5-3B-Instruct
                     </div>
                 </div>
 
-                <div class="edu-card reveal delay-1">
-                    <div class="edu-year">2022 – 2025</div>
-                    <div class="edu-degree">B.Sc. Mathematics</div>
-                    <div class="edu-school">Midnapore College (Autonomous)</div>
-                    <div class="edu-details">
-                        Strong foundation in Linear Algebra, Probability & Statistics.
+                <div class="exp-body">
+                    <div class="exp-top-row">
+                        <span class="badge badge-indigo"><i class="fas fa-briefcase"></i> Summer Internship</span>
+                        <span class="exp-date">May 2026 – Jul 2026</span>
                     </div>
-                </div>
 
-                <div class="edu-card reveal delay-2">
-                    <div style="margin-bottom: 1.5rem;">
-                        <div class="edu-year">2020 – 2022</div>
-                        <div class="edu-degree" style="font-size: 1.1rem;">
-                            Higher Secondary
-                        </div>
-                        <div class="edu-school">Rajagram S.B. Raha Institution</div>
+                    <h3 class="exp-role">Automated Long-Answer Grading via Fine-Tuned LLM</h3>
+                    <div class="exp-org">
+                        <i class="fas fa-university"></i>
+                        Indian Institute of Engineering Science and Technology (IIEST), Shibpur
                     </div>
-                    <div>
-                        <div class="edu-year">2016 – 2020</div>
-                        <div class="edu-degree" style="font-size: 1.1rem;">Secondary (10th)</div>
-                        <div class="edu-school">Joypur High School</div>
+
+                    <ul class="exp-bullets">
+                        <li>
+                            Developed a <strong>rubric-based automated grading pipeline</strong> using a fine-tuned
+                            LLM to evaluate student answers against individual assessment criteria and produce
+                            explainable, criterion-level scores.
+                        </li>
+                        <li>
+                            Fine-tuned <strong>Qwen2.5-3B-Instruct</strong> with <strong>QLoRA (4-bit NF4, LoRA r=16)</strong>
+                            on 700 labeled records, delivering substantial accuracy gains over the baseline across
+                            <strong>1,150 test records</strong>.
+                        </li>
+                    </ul>
+
+                    <div class="metric-chips">
+                        <span class="metric-chip"><strong>r = 0.857</strong> Pearson Corr.</span>
+                        <span class="metric-chip"><strong>85.4%</strong> Rubric Accuracy</span>
+                        <span class="metric-chip"><strong>45%</strong> Error Reduction</span>
+                    </div>
+
+                    <div class="exp-tech">
+                        <span>Qwen2.5-3B-Instruct</span>
+                        <span>QLoRA / LoRA</span>
+                        <span>PyTorch</span>
+                        <span>4-bit NF4</span>
+                        <span>NLP Evaluation</span>
+                    </div>
+
+                    <div class="exp-actions">
+                        <a href="https://github.com/Ayan074/Ayan074-Automated-Long-Answer-Grading-using-QLoRA-Fine-Tuned-Qwen2.5-3B-Instruct" target="_blank" rel="noopener noreferrer" class="icon-action-btn" aria-label="View GitHub Repository" title="GitHub Repository">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1ys4TPdz7dg5gt3V17TF77SUJU2sqK80H/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-pill-btn">
+                            <i class="fas fa-certificate"></i> View Certificate
+                        </a>
                     </div>
                 </div>
+            </div>
+
+            <div class="experience-note reveal delay-1">
+                <i class="fas fa-flask"></i>
+                <span>
+                    Also completed a research project with <strong>FLAME University</strong> (Jul 2026 – Dec 2026)
+                    analyzing 1M+ Glassdoor reviews — see it featured first in <a href="#projects">Projects</a>.
+                </span>
             </div>
         </div>
     </section>
@@ -231,85 +303,90 @@
 
             <div class="skills-grid">
                 <div class="skill-card reveal">
-                    <div class="skill-icon" style="background:rgba(245,158,11,0.15); color:#fbbf24;"><i class="fas fa-code"></i></div>
-                    <h3>Programming</h3>
+                    <div class="skill-icon amber"><i class="fas fa-code"></i></div>
+                    <h3>Programming &amp; Querying</h3>
                     <div class="skill-tags">
                         <span class="skill-tag accent">Python</span>
+                        <span class="skill-tag accent">SQL</span>
                         <span class="skill-tag">C</span>
                         <span class="skill-tag">R</span>
                     </div>
                 </div>
 
                 <div class="skill-card reveal delay-1">
-                    <div class="skill-icon blue"><i class="fas fa-robot"></i></div>
-                    <h3>Machine Learning & Deep Learning</h3>
+                    <div class="skill-icon emerald"><i class="fas fa-brain"></i></div>
+                    <h3>LLMs &amp; Agentic AI</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag accent">PyTorch</span>
-                        <span class="skill-tag">Scikit-Learn</span>
-                        <span class="skill-tag">CNNs</span>
-                        <span class="skill-tag">RNNs</span>
-                        <span class="skill-tag">Computer Vision</span>
-                        <span class="skill-tag">OpenCV</span>
-                        <span class="skill-tag">Reinforcement Learning</span>
-                        <span class="skill-tag">Feature Engineering</span>
-                        <span class="skill-tag">Model Evaluation</span>
-                        <span class="skill-tag">Hyperparameter Tuning</span>
+                        <span class="skill-tag accent">LLM Fine-Tuning (QLoRA/LoRA)</span>
+                        <span class="skill-tag accent">RAG</span>
+                        <span class="skill-tag accent">A2A Protocol</span>
+                        <span class="skill-tag accent">MCP / FastMCP</span>
+                        <span class="skill-tag">LLaMA</span>
+                        <span class="skill-tag">Qwen2.5</span>
+                        <span class="skill-tag">Ollama</span>
+                        <span class="skill-tag">Prompt Engineering</span>
+                        <span class="skill-tag">LangChain</span>
+                        <span class="skill-tag">Generative AI</span>
                     </div>
                 </div>
 
                 <div class="skill-card reveal delay-2">
-                    <div class="skill-icon emerald"><i class="fas fa-brain"></i></div>
-                    <h3>AI Systems</h3>
+                    <div class="skill-icon blue"><i class="fas fa-robot"></i></div>
+                    <h3>AI / ML &amp; Deep Learning</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag accent">LangChain</span>
-                        <span class="skill-tag accent">Generative AI</span>
-                        <span class="skill-tag accent">RAG Pipelines</span>
-                        <span class="skill-tag">LLMs</span>
-                        <span class="skill-tag">Agentic AI</span>
-                        <span class="skill-tag">Prompt Engineering</span>
-                        <span class="skill-tag">Multi-Agent Systems</span>
-                        <span class="skill-tag">A2A Protocol</span>
-                        <span class="skill-tag">MCP</span>
+                        <span class="skill-tag accent">PyTorch</span>
+                        <span class="skill-tag accent">Scikit-Learn</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Deep Learning</span>
+                        <span class="skill-tag">NLP</span>
+                        <span class="skill-tag">Computer Vision</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">Topic Modeling (LDA)</span>
+                        <span class="skill-tag">Reinforcement Learning</span>
+                        <span class="skill-tag">Model Evaluation</span>
                     </div>
                 </div>
 
                 <div class="skill-card reveal">
                     <div class="skill-icon purple"><i class="fas fa-server"></i></div>
-                    <h3>Distributed Systems</h3>
+                    <h3>Backend &amp; Distributed Systems</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">Apache Hadoop</span>
+                        <span class="skill-tag accent">FastAPI</span>
+                        <span class="skill-tag accent">Celery</span>
+                        <span class="skill-tag accent">Redis</span>
+                        <span class="skill-tag">Microservices</span>
                         <span class="skill-tag">Apache Spark</span>
+                        <span class="skill-tag">Apache Hadoop</span>
                         <span class="skill-tag">Ray</span>
                         <span class="skill-tag">Dask</span>
-                        <span class="skill-tag">Redis</span>
-                        <span class="skill-tag">Microservices</span>
+                        <span class="skill-tag">Streamlit</span>
                     </div>
                 </div>
 
                 <div class="skill-card reveal delay-1">
-                    <div class="skill-icon" style="background:rgba(236,72,153,0.15); color:#f472b6;"><i class="fas fa-database"></i></div>
-                    <h3>Data Science</h3>
+                    <div class="skill-icon pink"><i class="fas fa-chart-line"></i></div>
+                    <h3>Data Science &amp; Econometrics</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">Pandas</span>
-                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag accent">Pandas</span>
+                        <span class="skill-tag accent">NumPy</span>
                         <span class="skill-tag">Matplotlib</span>
-                        <span class="skill-tag">EDA</span>
                         <span class="skill-tag">Statistical Modeling</span>
+                        <span class="skill-tag">Panel Regression (OLS)</span>
+                        <span class="skill-tag">EDA</span>
+                        <span class="skill-tag">Web Scraping</span>
                         <span class="skill-tag">Time Series</span>
                     </div>
                 </div>
 
                 <div class="skill-card reveal delay-2">
-                    <div class="skill-icon" style="background:rgba(20,184,166,0.15); color:#2dd4bf;"><i class="fas fa-tools"></i></div>
-                    <h3>Tools & Deployment</h3>
+                    <div class="skill-icon teal"><i class="fas fa-tools"></i></div>
+                    <h3>Tools &amp; Workflow</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Git</span>
                         <span class="skill-tag">GitHub</span>
-                        <span class="skill-tag">VS Code</span>
                         <span class="skill-tag">Jupyter Notebook</span>
-                        <span class="skill-tag">Streamlit</span>
-                        <span class="skill-tag">FastAPI</span>
-                        <span class="skill-tag">Ubuntu Linux</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Linux (Ubuntu)</span>
                         <span class="skill-tag">LaTeX</span>
                     </div>
                 </div>
@@ -321,228 +398,310 @@
     <section id="projects" class="projects-section">
         <div class="container">
             <div class="section-header reveal">
-                <h2>Featured Work</h2>
+                <h2><span class="section-number">04.</span> Featured Projects</h2>
                 <div class="section-line"></div>
             </div>
 
-            <!-- Project 1: AutoPrepAI -->
-            <div class="featured-project reveal">
+            <!-- Interactive Filter Bar -->
+            <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                <button class="filter-btn" data-filter="nlp" role="tab" aria-selected="false">NLP &amp; Data</button>
+                <button class="filter-btn" data-filter="distributed" role="tab" aria-selected="false">Distributed Systems</button>
+                <button class="filter-btn" data-filter="llm" role="tab" aria-selected="false">LLMs &amp; Agentic AI</button>
+                <button class="filter-btn" data-filter="cv" role="tab" aria-selected="false">Computer Vision</button>
+            </div>
+
+            <!-- Project 1: Glassdoor Temporal Analysis (FLAME University) -->
+            <article class="featured-project reveal" data-category="nlp">
                 <div class="project-image">
-                    <img src="assets/project-autoprepai.png" alt="AutoPrepAI" loading="lazy">
+                    <img src="assets/project-glassdoor.jpg" alt="Multidimensional Temporal Analysis of Glassdoor Reviews" loading="lazy">
                     <div class="project-image-overlay"></div>
                 </div>
                 <div class="project-content">
-                    <div class="project-label">Agentic AI & Multi-Agent System</div>
-                    <h3 class="project-title">AutoPrepAI</h3>
+                    <div class="project-label">FLAME University · Jul 2026 – Dec 2026</div>
+                    <h3 class="project-title">Multidimensional Temporal Analysis of Glassdoor Reviews</h3>
                     <div class="project-desc">
-                        Developed a <strong>multi-agent AI platform</strong> using A2A (Agent-to-Agent)
-                        communication and MCP (Model Context Protocol) to automate the end-to-end
-                        data science lifecycle. Implemented collaborative AI agents for data preprocessing,
-                        EDA, feature engineering, model training, evaluation, and automated report generation.
+                        Scraped and analyzed <strong>1M+ Glassdoor reviews</strong> across <strong>87 Fortune-listed
+                        companies (2008–2026)</strong> to study temporal shifts in workplace culture discourse.
+                        Trained a <strong>20-topic LDA model (C<sub>v</sub> = 0.55)</strong> identifying 9 culture
+                        themes and ran <strong>OLS panel regression</strong> with company fixed effects and clustered
+                        standard errors — confirming a significant upward trend (<strong>β = +0.004, p &lt; 0.001</strong>)
+                        robust across 5 specifications.
+                    </div>
+                    <div class="metric-chips">
+                        <span class="metric-chip"><strong>1M+</strong> Reviews</span>
+                        <span class="metric-chip"><strong>87</strong> Companies</span>
+                        <span class="metric-chip"><strong>C<sub>v</sub> = 0.55</strong> LDA</span>
                     </div>
                     <div class="project-tech">
-                        <span>A2A Protocol</span>
-                        <span>MCP</span>
-                        <span>Ollama</span>
-                        <span>FastAPI</span>
+                        <span>Web Scraping</span>
+                        <span>NLP</span>
+                        <span>Topic Modeling</span>
+                        <span>Econometrics</span>
                         <span>Python</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/Ayan074/AutoPrepAI-Autonomous-Multi-Agent-Data-Science-Pipeline-using-A2A-MCP" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://drive.google.com/file/d/1KCLYdgKBPzYYyfFCZIeMqsBWu82nN-sh/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-pill-btn">
+                            <i class="fas fa-certificate"></i> Certificate
+                        </a>
+                        <a href="https://github.com/Ayan074/Multidimensional-Temporal-Analysis-of-Glassdoor-Reviews-for-Employee-Satisfaction" target="_blank" rel="noopener noreferrer" class="icon-action-btn" aria-label="GitHub Repository" title="GitHub Repository">
+                            <i class="fab fa-github"></i>
+                        </a>
                     </div>
                 </div>
-            </div>
+            </article>
 
-            <!-- Project 2: Smart HVAC -->
-            <div class="featured-project reverse reveal">
+            <!-- Project 2: PriceScope -->
+            <article class="featured-project reverse reveal" data-category="distributed">
                 <div class="project-image">
-                    <img src="assets/project-smarthvac.png" alt="Smart HVAC" loading="lazy">
+                    <img src="assets/project-pricescope.png" alt="PriceScope Distributed Price Comparison Platform" loading="lazy">
                     <div class="project-image-overlay"></div>
                 </div>
                 <div class="project-content">
-                    <div class="project-label">Reinforcement Learning</div>
-                    <h3 class="project-title">Intelligent Energy Brain — Smart HVAC</h3>
+                    <div class="project-label">Distributed Systems · Jan 2026 – May 2026</div>
+                    <h3 class="project-title">PriceScope — Distributed Price Comparison Platform</h3>
                     <div class="project-desc">
-                        Developed an AI-powered <strong>HVAC optimization system</strong> using Deep Reinforcement
-                        Learning (DQN), physics-based thermal simulation, and a real-time digital twin
-                        dashboard. Built a custom Gymnasium environment with thermodynamic modeling,
-                        adaptive comfort prediction, and autonomous energy-efficient control.
+                        Engineered a scalable microservices platform aggregating product data from
+                        <strong>5 e-commerce sources</strong> (Amazon, eBay, Google Shopping, Walmart, Target) via
+                        scatter-gather orchestration and dedicated <strong>Celery worker queues</strong>. Built
+                        per-source circuit breakers, async fallbacks, normalization, deduplication, and value-score
+                        ranking — topped with an <strong>MCP-based GPT-4o-mini analysis layer</strong> and
+                        <strong>Redis caching</strong>.
+                    </div>
+                    <div class="metric-chips">
+                        <span class="metric-chip"><strong>5</strong> Sources</span>
+                        <span class="metric-chip"><strong>Circuit</strong> Breakers</span>
+                        <span class="metric-chip"><strong>MCP +</strong> Redis</span>
                     </div>
                     <div class="project-tech">
-                        <span>DQN</span>
-                        <span>Stable-Baselines3</span>
-                        <span>Gymnasium</span>
-                        <span>Streamlit</span>
-                        <span>PyTorch</span>
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>Celery</span>
+                        <span>Redis</span>
+                        <span>MCP</span>
+                        <span>GPT-4o-mini</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/Ayan074/An-Intelligent-Energy-Brain-for-Smart-Buildings-Smart-HVAC-Project" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://github.com/Ayan074/PriceScope-Distributed-AI-Price-Comparison-Platform.git" target="_blank" rel="noopener noreferrer" class="icon-action-btn" aria-label="GitHub Repository" title="GitHub Repository">
+                            <i class="fab fa-github"></i>
+                        </a>
                     </div>
                 </div>
-            </div>
+            </article>
 
-            <!-- Project 3: Gait Recognition -->
-            <div class="featured-project reveal">
+            <!-- Project 3: AutoPrepAI -->
+            <article class="featured-project reveal" data-category="llm">
                 <div class="project-image">
-                    <img src="assets/project-gait.png" alt="Gait Recognition" loading="lazy">
+                    <img src="assets/project-autoprepai.png" alt="AutoPrepAI Multi-Agent Data Science Pipeline" loading="lazy">
                     <div class="project-image-overlay"></div>
                 </div>
                 <div class="project-content">
-                    <div class="project-label">Computer Vision & Deep Learning</div>
-                    <h3 class="project-title">Gait Recognition System</h3>
+                    <div class="project-label">Agentic AI · Jan 2026 – May 2026</div>
+                    <h3 class="project-title">AutoPrepAI — Multi-Agent Data Science Pipeline</h3>
                     <div class="project-desc">
-                        Developed a deep learning-based <strong>biometric identification system</strong>
-                        for recognizing individuals using walking patterns (gait). Leveraged CNNs
-                        and temporal feature aggregation techniques for multi-view gait recognition
-                        on the <strong>CASIA-B dataset</strong>.
+                        Built an autonomous platform of <strong>9 specialized AI agents</strong> orchestrated by a
+                        local LLM (<strong>Ollama / LLaMA 3.2</strong>) covering profiling, EDA, imputation, encoding,
+                        and model training end to end — cutting manual preprocessing time by an estimated
+                        <strong>70%</strong>. Wired inter-agent communication over <strong>A2A (JSON-RPC)</strong>,
+                        exposed <strong>8 data operations via FastMCP</strong>, and added a self-healing
+                        <strong>Reflection Agent</strong>.
+                    </div>
+                    <div class="metric-chips">
+                        <span class="metric-chip"><strong>9</strong> AI Agents</span>
+                        <span class="metric-chip"><strong>~70%</strong> Time Saved</span>
+                        <span class="metric-chip"><strong>8</strong> FastMCP Ops</span>
                     </div>
                     <div class="project-tech">
-                        <span>CNNs</span>
+                        <span>Python</span>
+                        <span>A2A</span>
+                        <span>FastMCP</span>
+                        <span>Ollama (LLaMA 3.2)</span>
+                        <span>Streamlit</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Ayan074/AutoPrepAI-Autonomous-Multi-Agent-Data-Science-Pipeline-using-A2A-MCP.git" target="_blank" rel="noopener noreferrer" class="icon-action-btn" aria-label="GitHub Repository" title="GitHub Repository">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 4: Gait Recognition -->
+            <article class="featured-project reverse reveal" data-category="cv">
+                <div class="project-image">
+                    <img src="assets/project-gait.png" alt="Gait-Based Human Identification using Deep Learning" loading="lazy">
+                    <div class="project-image-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <div class="project-label">Computer Vision · Jan 2026 – Apr 2026</div>
+                    <h3 class="project-title">Gait-Based Human Identification using Deep Learning</h3>
+                    <div class="project-desc">
+                        Designed a <strong>spatiotemporal CNN</strong> with temporal max-pooling to extract
+                        <strong>256-dimensional gait embeddings</strong> from silhouette sequences for video-based
+                        biometric identification. Preprocessed the <strong>CASIA-B dataset (13.6K+ sequences)</strong>
+                        with OpenCV and evaluated cross-view retrieval across <strong>11 camera viewpoints (0°–180°)</strong>
+                        using cosine distance.
+                    </div>
+                    <div class="metric-chips">
+                        <span class="metric-chip"><strong>92%</strong> Rank-1</span>
+                        <span class="metric-chip"><strong>96%</strong> Rank-5</span>
+                        <span class="metric-chip"><strong>13.6K+</strong> Sequences</span>
+                    </div>
+                    <div class="project-tech">
+                        <span>Python</span>
                         <span>PyTorch</span>
                         <span>OpenCV</span>
                         <span>CASIA-B</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/Ayan074/Deep-Learning-Based-Multi-View-Gait-Recognition-for-Human-Identification" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://github.com/Ayan074/Deep-Learning-Based-Multi-View-Gait-Recognition-for-Human-Identification.git" target="_blank" rel="noopener noreferrer" class="icon-action-btn" aria-label="GitHub Repository" title="GitHub Repository">
+                            <i class="fab fa-github"></i>
+                        </a>
                     </div>
                 </div>
-            </div>
+            </article>
 
-            <!-- Project 4: PriceScope -->
-            <div class="featured-project reverse reveal">
-                <div class="project-image">
-                    <img src="assets/project-pricescope.png" alt="PriceScope" loading="lazy">
-                    <div class="project-image-overlay"></div>
-                </div>
-                <div class="project-content">
-                    <div class="project-label">Distributed Systems & Data Engineering</div>
-                    <h3 class="project-title">PriceScope</h3>
-                    <div class="project-desc">
-                        Built a <strong>distributed price comparison platform</strong> that aggregates
-                        product information from multiple e-commerce sources and enables real-time
-                        price comparison. Implemented data collection, preprocessing, and search
-                        functionalities for cross-platform product discovery.
-                    </div>
-                    <div class="project-tech">
-                        <span>Dask</span>
-                        <span>Python</span>
-                        <span>Streamlit</span>
-                        <span>Pandas</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Ayan074/PriceScope-Distributed-AI-Price-Comparison-Platform" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 5: Titanic -->
-            <div class="featured-project reveal">
-                <div class="project-image">
-                    <img src="assets/project-titanic.png" alt="Titanic Survival Prediction" loading="lazy">
-                    <div class="project-image-overlay"></div>
-                </div>
-                <div class="project-content">
-                    <div class="project-label">Machine Learning</div>
-                    <h3 class="project-title">Titanic Survival Prediction</h3>
-                    <div class="project-desc">
-                        Designed and implemented a <strong>machine learning classification pipeline</strong>
-                        to predict passenger survival on the Titanic dataset. Applied data preprocessing,
-                        EDA, feature engineering, and model evaluation techniques to develop
-                        accurate and interpretable predictive models.
-                    </div>
-                    <div class="project-tech">
-                        <span>Scikit-Learn</span>
-                        <span>XGBoost</span>
-                        <span>Pandas</span>
-                        <span>Feature Eng.</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Ayan074/Titanic-survival--Prediction" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <!-- Additional Project Highlight -->
+            <div class="more-projects reveal">
+                <h3 class="more-projects-heading">More Engineering Work</h3>
+                <div class="more-projects-grid">
+                    <div class="mini-project-card">
+                        <div class="mini-project-thumb">
+                            <img src="assets/project-smarthvac.png" alt="Smart HVAC Deep RL Energy Optimization" loading="lazy">
+                        </div>
+                        <div class="mini-project-info">
+                            <div class="project-label">Reinforcement Learning · Aug 2025 – Dec 2025</div>
+                            <h4>Intelligent Energy Brain — Smart HVAC</h4>
+                            <p>
+                                Deep RL (DQN) HVAC optimization with a custom Gymnasium thermodynamic environment,
+                                adaptive comfort modeling, and a real-time Streamlit digital twin dashboard.
+                            </p>
+                            <div class="mini-project-footer">
+                                <div class="project-tech">
+                                    <span>DQN</span>
+                                    <span>Stable-Baselines3</span>
+                                    <span>Gymnasium</span>
+                                    <span>Streamlit</span>
+                                </div>
+                                <a href="https://github.com/Ayan074/An-Intelligent-Energy-Brain-for-Smart-Buildings-Smart-HVAC-Project" target="_blank" rel="noopener noreferrer" class="icon-action-btn small" aria-label="GitHub Repository" title="GitHub Repository">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ========== EXPERIENCE & ACHIEVEMENTS ========== -->
-    <section id="experience" class="experience-section">
+    <!-- ========== EDUCATION, CREDENTIALS & LEADERSHIP ========== -->
+    <section id="education" class="education-section">
         <div class="container">
             <div class="section-header reveal">
-                <h2><span class="section-number">04.</span> Journey & Achievements</h2>
+                <h2><span class="section-number">05.</span> Education &amp; Credentials</h2>
                 <div class="section-line"></div>
             </div>
 
-            <div class="timeline">
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot active"></div>
-                    <div class="timeline-title">Research Intern — Flame University</div>
-                    <div class="timeline-meta">Employee Branding Research | Jul 2026 – Present</div>
-                    <p class="timeline-desc">
-                        Conducting research on <strong>Employee Branding</strong> using real-world organizational
-                        datasets. Applying statistical analysis, NLP techniques, and data-driven insights to
-                        understand employer brand perception and talent acquisition strategies.
-                    </p>
-                    <div class="timeline-badge">
-                        <span class="badge badge-green">Ongoing</span>
+            <!-- Education Cards (Marks/CGPA intentionally omitted per user preference) -->
+            <div class="education-grid">
+                <div class="edu-card reveal">
+                    <div class="edu-year">2025 – Present</div>
+                    <div class="edu-degree">M.Sc. in Data Science &amp; AI</div>
+                    <div class="edu-school">Ramakrishna Mission Vivekananda Educational &amp; Research Institute (RKMVERI)</div>
+                    <div class="edu-details">
+                        Focus on Machine Learning, Deep Learning, LLMs, Agentic AI, and Distributed Computing.
                     </div>
                 </div>
 
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot active"></div>
-                    <div class="timeline-title">Summer Research Intern — IIEST Shibpur</div>
-                    <div class="timeline-meta">Dept. of Computer Science & Technology | May 2026 – Aug 2026</div>
-                    <p class="timeline-desc">
-                        Worked on building an <strong>Automated Handwritten Answer Grading System</strong>
-                        using deep learning and computer vision. Developed models for handwriting recognition,
-                        text extraction, and intelligent evaluation on handwritten answer sheet datasets.
-                    </p>
-                </div>
-
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot inactive"></div>
-                    <div class="timeline-title">M.Sc. Data Science & AI</div>
-                    <div class="timeline-meta">RKMVERI, Belur | 2025 – 2027</div>
-                    <p class="timeline-desc">
-                        Pursuing advanced coursework in Deep Learning, NLP, Reinforcement Learning,
-                        Distributed Computing, and Agentic AI. Building multi-agent AI pipelines
-                        and production-grade ML systems.
-                    </p>
-                </div>
-
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot inactive"></div>
-                    <div class="timeline-title">IIT-JAM 2025 & CUET-PG 2025 — Qualified</div>
-                    <div class="timeline-meta">National-Level Entrance Exams | 2025</div>
-                    <p class="timeline-desc">
-                        Successfully qualified both IIT-JAM (Mathematics) and CUET-PG (Mathematics)
-                        national-level entrance examinations, demonstrating strong mathematical aptitude.
-                    </p>
-                </div>
-
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot inactive"></div>
-                    <div class="timeline-title">B.Sc. Mathematics</div>
-                    <div class="timeline-meta">Midnapore College (Autonomous) | 2022 – 2025</div>
-                    <p class="timeline-desc">
-                        Built a strong mathematical foundation spanning Linear Algebra, Probability,
-                        Statistics, and Optimization — the core pillars underlying modern ML algorithms.
-                    </p>
-                </div>
-
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot inactive"></div>
-                    <div class="timeline-title">NPTEL Certification</div>
-                    <div class="timeline-meta">
-                        The Joy of Computing using Python | 2026
-                        &nbsp;
-                        <a href="https://drive.google.com/file/d/1M1vOk8Ch6fg1ytUCzVxIUEsFnFep5U5d/view?usp=sharing" target="_blank" style="color:var(--accent-light);">
-                            <i class="fas fa-external-link-alt"></i> View Certificate
-                        </a>
+                <div class="edu-card reveal delay-1">
+                    <div class="edu-year">2022 – 2025</div>
+                    <div class="edu-degree">B.Sc. (Honours) in Mathematics</div>
+                    <div class="edu-school">Midnapore College (Autonomous)</div>
+                    <div class="edu-details">
+                        Strong theoretical base in Linear Algebra, Probability, Statistics &amp; Optimization.
                     </div>
-                    <p class="timeline-desc">
-                        Completed NPTEL certification in Python programming from IIT,
-                        strengthening foundational programming and computational thinking skills.
-                    </p>
+                </div>
+
+                <div class="edu-card edu-card-school reveal delay-2">
+                    <div class="edu-school-block">
+                        <div class="edu-year">2022 · WBCHSE</div>
+                        <div class="edu-degree edu-degree-sm">Higher Secondary (Class XII)</div>
+                        <div class="edu-school">Rajagram S.B. Raha Institution</div>
+                    </div>
+                    <div class="edu-divider"></div>
+                    <div class="edu-school-block">
+                        <div class="edu-year">2020 · WBBSE</div>
+                        <div class="edu-degree edu-degree-sm">Secondary Education (Class X)</div>
+                        <div class="edu-school">Joypur High School</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Relevant Coursework -->
+            <div class="coursework-strip reveal">
+                <div class="coursework-title"><i class="fas fa-book-open"></i> Relevant Coursework</div>
+                <div class="coursework-tags">
+                    <span>Machine Learning</span>
+                    <span>Artificial Intelligence</span>
+                    <span>Deep Learning</span>
+                    <span>Large Language Models (LLM)</span>
+                    <span>Agentic AI</span>
+                    <span>Probability &amp; Statistics</span>
+                    <span>Linear Algebra</span>
+                    <span>Distributed Computing</span>
+                    <span>Database Management System</span>
+                </div>
+            </div>
+
+            <!-- Achievements, Certifications & Leadership -->
+            <div class="credentials-grid">
+                <div class="cred-card reveal">
+                    <div class="cred-icon amber"><i class="fas fa-trophy"></i></div>
+                    <h3>Achievements</h3>
+                    <ul class="cred-list">
+                        <li>
+                            <strong>IIT JAM 2025 — Mathematics</strong>
+                            <span>Qualified (National Entrance Exam)</span>
+                        </li>
+                        <li>
+                            <strong>CUET (PG) 2025 — Mathematics</strong>
+                            <span>Qualified (National Entrance Exam)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="cred-card reveal delay-1">
+                    <div class="cred-icon blue"><i class="fas fa-certificate"></i></div>
+                    <h3>Certifications</h3>
+                    <ul class="cred-list">
+                        <li>
+                            <strong>NPTEL — Python Programming</strong>
+                            <a href="https://drive.google.com/file/d/1M1vOk8Ch6fg1ytUCzVxIUEsFnFep5U5d/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-cert-link">
+                                <i class="fas fa-external-link-alt"></i> Certificate
+                            </a>
+                        </li>
+                        <li>
+                            <strong>NPTEL — Introduction to LLMs</strong>
+                            <a href="https://drive.google.com/file/d/1-2NnqlRhzh63BMKBb6YMt_6eof5xp5Hv/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-cert-link">
+                                <i class="fas fa-external-link-alt"></i> Certificate
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="cred-card reveal delay-2">
+                    <div class="cred-icon emerald"><i class="fas fa-users"></i></div>
+                    <h3>Leadership &amp; Volunteering</h3>
+                    <ul class="cred-list">
+                        <li>
+                            <strong>Quiz Event Lead</strong>
+                            <span>Perceptron 2027 — University Tech Fest</span>
+                        </li>
+                        <li>
+                            <strong>Volunteer</strong>
+                            <span>Puzzle &amp; Treasure Hunt Events, Perceptron 2026</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -550,33 +709,42 @@
 
     <!-- ========== CONNECT WITH ME ========== -->
     <section id="contact" class="contact-section">
-        <div class="container" style="max-width: 800px;">
+        <div class="container contact-container">
             <h2 class="reveal">Let's Connect</h2>
             <p class="reveal delay-1">
-                I'm actively looking for opportunities in <strong>AI/ML Engineering</strong> and <strong>Data Science</strong>.
-                Whether you have a role, a question, or just want to say hi — I'd love to hear from you!
+                I'm actively looking for opportunities in <strong>AI/ML Engineering</strong>,
+                <strong>Data Science</strong>, and <strong>Applied Research</strong>.
+                Send me a direct message right here or reach out on LinkedIn and GitHub.
             </p>
 
-            <!-- Contact Icons -->
+            <!-- Icon-only Social Links (No raw URLs, no phone number) -->
             <div class="contact-icons reveal delay-2">
-                <a href="mailto:batabyalayan1@gmail.com" class="contact-icon-btn" aria-label="Email">
+                <a href="mailto:batabyalayan1@gmail.com" class="contact-icon-btn" aria-label="Email" title="Email">
                     <i class="fas fa-envelope"></i>
                     <span>Email</span>
                 </a>
-                <a href="https://www.linkedin.com/in/ayan45" target="_blank" class="contact-icon-btn linkedin" aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/in/ayan45/" target="_blank" rel="noopener noreferrer" class="contact-icon-btn linkedin" aria-label="LinkedIn" title="LinkedIn">
                     <i class="fab fa-linkedin-in"></i>
                     <span>LinkedIn</span>
                 </a>
-                <a href="https://github.com/Ayan074" target="_blank" class="contact-icon-btn" aria-label="GitHub">
+                <a href="https://github.com/Ayan074" target="_blank" rel="noopener noreferrer" class="contact-icon-btn" aria-label="GitHub" title="GitHub">
                     <i class="fab fa-github"></i>
                     <span>GitHub</span>
                 </a>
+                <a href="Final_Resume.pdf" target="_blank" rel="noopener noreferrer" class="contact-icon-btn resume" aria-label="Resume PDF" title="Resume">
+                    <i class="fas fa-file-pdf"></i>
+                    <span>Resume</span>
+                </a>
             </div>
 
-            <p class="reveal delay-3" style="color:var(--text-muted); font-size:0.85rem; margin-top:1.5rem;">Or use the <strong style="color:var(--accent-light);">✉️ Message Me</strong> button at the bottom-left corner</p>
+            <div class="contact-cta-row reveal delay-3">
+                <button type="button" class="btn-primary js-open-chat">
+                    <i class="fas fa-comment-dots"></i> Send Direct Message
+                </button>
+            </div>
 
             <div class="footer reveal delay-4">
-                <p>&copy; 2026 Ayan Kumar Batabyal. Designed & Built by Ayan.</p>
+                <p>&copy; 2026 Ayan Kumar Batabyal &middot; Built with precision for Data Science &amp; AI.</p>
             </div>
         </div>
     </section>
@@ -586,35 +754,59 @@
         <i class="fas fa-chevron-up"></i>
     </button>
 
-    <!-- Connect With Me Toggle -->
-    <button class="connect-toggle" id="connectToggle" aria-label="Connect with me">
-        <i class="fas fa-paper-plane"></i>
+    <!-- Direct Message Toggle -->
+    <button class="connect-toggle" id="connectToggle" aria-label="Open direct message chat" aria-expanded="false">
+        <i class="fas fa-comment-dots"></i>
         <span class="connect-toggle-label">Message Me</span>
     </button>
 
-    <!-- Connect With Me Form -->
-    <div class="ai-chat-window" id="connectWindow">
-        <div class="ai-chat-header">
-            <span>✉️ Send Me a Message</span>
-            <button class="ai-chat-close" id="connectClose">&times;</button>
+    <!-- Messenger-Style Direct Message Widget -->
+    <div class="chat-widget" id="connectWindow" role="dialog" aria-label="Direct message with Ayan" aria-hidden="true">
+        <div class="chat-header">
+            <div class="chat-header-profile">
+                <div class="chat-avatar-wrap">
+                    <img src="assets/profile.png" alt="Ayan" class="chat-avatar">
+                    <span class="chat-online-dot"></span>
+                </div>
+                <div>
+                    <div class="chat-header-name">Ayan Kumar Batabyal</div>
+                    <div class="chat-header-status">Direct Message · Replies via email</div>
+                </div>
+            </div>
+            <div class="chat-header-actions">
+                <button type="button" class="chat-icon-btn" id="chatResetBtn" title="Clear conversation" aria-label="Clear conversation">
+                    <i class="fas fa-rotate-left"></i>
+                </button>
+                <button type="button" class="chat-icon-btn chat-close-btn" id="connectClose" title="Close" aria-label="Close message window">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
         </div>
-        <form class="connect-form" id="connectForm">
-            <div class="form-group">
-                <label for="formName">Your Name</label>
-                <input type="text" id="formName" placeholder="John Doe" required autocomplete="name">
+
+        <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+        <div class="chat-quick-chips" id="chatQuickChips">
+            <button type="button" class="quick-chip" data-text="Hi Ayan! I'd love to discuss an AI/ML role with you.">Hiring / Role</button>
+            <button type="button" class="quick-chip" data-text="Hi Ayan! I'd like to collaborate on a research project.">Research Collab</button>
+            <button type="button" class="quick-chip" data-text="Hi Ayan! I had a quick question about one of your projects.">Project Question</button>
+        </div>
+
+        <form class="chat-composer" id="connectForm" novalidate>
+            <div class="chat-identity-row" id="chatIdentityRow">
+                <input type="text" id="formName" placeholder="Your name" required autocomplete="name" aria-label="Your name">
+                <input type="email" id="formEmail" placeholder="Your email" required autocomplete="email" aria-label="Your email">
             </div>
-            <div class="form-group">
-                <label for="formEmail">Your Email</label>
-                <input type="email" id="formEmail" placeholder="john@example.com" required autocomplete="email">
+            <div class="chat-identity-saved" id="chatIdentitySaved" hidden>
+                <span id="chatSavedLabel"></span>
+                <button type="button" id="chatEditIdentity" class="chat-edit-btn">Change</button>
             </div>
-            <div class="form-group">
-                <label for="formMessage">Message</label>
-                <textarea id="formMessage" rows="4" placeholder="Hi Ayan, I'd like to connect..." required></textarea>
+            <div class="chat-input-row">
+                <textarea id="formMessage" rows="1" placeholder="Type a message..." required aria-label="Message"></textarea>
+                <button type="submit" class="chat-send-btn" id="chatSendBtn" aria-label="Send message">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
             </div>
-            <button type="submit" class="form-submit-btn">
-                <i class="fas fa-paper-plane"></i>&nbsp; Open Email & Send
-            </button>
-            <p class="form-hint">Opens your email app to send directly — no third party involved.</p>
+            <div class="chat-status-note" id="chatStatusNote" role="status" aria-live="polite"></div>
         </form>
     </div>
 

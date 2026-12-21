@@ -1,42 +1,31 @@
-# Ayan's Data Science Portfolio 🚀
+# Ayan Kumar Batabyal — Data Science & AI Portfolio
 
-A modern, responsive portfolio website built with HTML, CSS & JavaScript showcasing my data science projects, skills, and experience.
+Modern, responsive portfolio website showcasing research internships, LLM fine-tuning, agentic AI systems, large-scale NLP & econometrics, distributed pipelines, and computer vision projects.
 
-## 🌟 Features
-- Animated particle network background
-- Glassmorphism dark theme design
-- Interactive typing effect
-- Animated skill bars & counters
-- 3D tilt project cards
-- Scroll-reveal animations
-- Fully responsive design
-- Project filtering system
-- Contact form
+## Live Demo
+https://ayan074.github.io/portfolio/
 
-## 🛠️ Tech Stack
-- HTML5
-- CSS3 (Custom Properties, Animations, Grid, Flexbox)
-- Vanilla JavaScript (Canvas API, Intersection Observer)
-- Google Fonts (Space Grotesk, Inter, JetBrains Mono)
+## Highlights
+- **Updated from latest CV (Dec 2026)** — IIEST Shibpur internship, FLAME University Glassdoor research, PriceScope microservices, AutoPrepAI multi-agent pipeline, and Gait Recognition
+- **Interactive Category Filters** — Filter flagship projects by NLP & Data, Distributed Systems, LLMs & Agentic AI, or Computer Vision
+- **Working Dark & Light Themes** — Persistent theme preference via `localStorage`
+- **Messenger-Style Direct Message Widget** — Chat bubbles, timestamps, quick-reply chips, and direct JSON inbox delivery via Web3Forms (no email-app popup, no redirect)
 
-## 🚀 Live Demo
-[View Portfolio](https://YOUR_USERNAME.github.io/portfolio/)
+## Activating Instant Direct Message Delivery
+1. Visit https://web3forms.com and enter your email address to receive a free access key.
+2. Open `script.js` and paste that key into:
+   ```js
+   const WEB3FORMS_ACCESS_KEY = 'YOUR_KEY_HERE';
+   ```
+3. Push the updated file to GitHub. Visitors can then message you straight inside the chat widget.
 
-## 📁 Project Structure
-```
+## Structure
+```text
 portfolio/
-├── index.html          # Main HTML file
-├── style.css           # All styles
-├── script.js           # Interactive features
-├── README.md           # This file
-├── .gitignore          # Git ignore rules
-└── assets/             # Images & media
-    ├── profile.png
-    ├── project-ml.png
-    ├── project-cv.png
-    ├── project-nlp.png
-    └── project-analytics.png
+├── index.html          # Main semantic layout
+├── style.css           # Dark/light theme tokens, glassmorphism & responsive grid
+├── script.js           # Animations, project filters, counters & chat widget
+├── Final_Resume.pdf    # Latest CV PDF
+├── README.md           # Documentation
+└── assets/             # Profile portrait & project illustrations
 ```
-
-## 📄 License
-MIT License - Feel free to use for your own portfolio!
