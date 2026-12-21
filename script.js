@@ -4,7 +4,7 @@
 // To activate instant direct-message delivery to your inbox (no email app popup,
 // no redirect): get a free access key at https://web3forms.com using your email
 // and paste it between the quotes below.
-const WEB3FORMS_ACCESS_KEY = '';
+const WEB3FORMS_ACCESS_KEY = 'd751b6aa-7d93-4cf7-815e-291087eeca53';
 const PORTFOLIO_OWNER_EMAIL = 'batabyalayan1@gmail.com';
 const CHAT_STORAGE_KEY = 'ayan_portfolio_chat_v2';
 const IDENTITY_STORAGE_KEY = 'ayan_portfolio_sender_v2';
